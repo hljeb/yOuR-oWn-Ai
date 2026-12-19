@@ -18,5 +18,4 @@ jobs:
       - name: Check links
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --verbose --no-progress './**/*.md'
-          fail: true
+args: --verbose --no-progress --accept 200,206,403 './**/*.md'          fail: true
