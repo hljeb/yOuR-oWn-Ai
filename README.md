@@ -2,8 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Link Check](https://github.com/genzanonsec/build-your-own-ai/actions/workflows/link-check.yml/badge.svg)](https://github.com/genzanonsec/build-your-own-ai/actions/workflows/link-check.yml)
-
+[![Link Check](https://github.com/hljeb/yOuR-oWn-Ai/actions/workflows/link-check.yml/badge.svg)](https://github.com/hljeb/yOuR-oWn-Ai/actions/workflows/link-check.yml)
 > “What I cannot create, I do not understand.” — Richard Feynman
 
 A curated, community-friendly collection of tutorials and reference implementations for learning how modern AI systems work by building them.
