@@ -1,0 +1,26 @@
+name: Report a broken link
+description: Report a resource link that no longer works
+title: "[Broken link]: "
+labels: ["broken-link"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Broken URL
+      placeholder: "https://..."
+    validations:
+      required: true
+  - type: input
+    id: section
+    attributes:
+      label: README section
+      placeholder: "Build your own Tokenizer"
+    validations:
+      required: false
+  - type: textarea
+    id: details
+    attributes:
+      label: Additional details
+      description: Tell us what happens when you open the link, or provide a replacement URL.
+    validations:
+      required: false
