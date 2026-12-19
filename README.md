@@ -2,15 +2,27 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Link Check](https://github.com/hljeb/yOuR-oWn-Ai/actions/workflows/link-check.yml/badge.svg)](https://github.com/hljeb/yOuR-oWn-Ai/actions/workflows/link-check.yml)
+# yOuR-oWn-Ai — The Robot Circus
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![Link Check](https://github.com/hljeb/yOuR-oWn-Ai/actions/workflows/link-check.yml/badge.svg)](https://github.com/hljeb/yOuR-oWn-Ai/actions/workflows/link-check.yml)
 
-Welcome, human. 🤖
+Welcome, fellow internet goblin.
 
-This is a slightly unhinged collection of AI tools, resources, guides, and shiny robot things.
+You've found a collection of AI tools, tutorials, projects, and other suspiciously intelligent things.
 
-Some are genius. Some are confusing. Some might eat your homework.
+We're here to learn how AI works, build cool stuff, and occasionally stare at a computer wondering what on earth just happened.
 
-Anyway, grab a snack. Let's teach your brain about AI. 🚀
+No PhD required. No fancy pants required. A working brain is optional, apparently.
+
+### The rules of the circus
+
+- Break things. Then figure out how to fix them.
+- Ask questions. Even the stupid ones. Especially the stupid ones.
+- Learn something new.
+- Share what you find.
+- Never trust a robot that says "I am 100% certain."
 
 Inspired by [Build Your Own X](https://github.com/codecrafters-io/build-your-own-x).
 
