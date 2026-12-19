@@ -2,11 +2,15 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Link Check](https://github.com/hljeb/yOuR-oWn-Ai/actions/workflows/link-check.yml/badge.svg)](https://github.com/hljeb/yOuR-oWn-Ai/actions/workflows/link-check.yml)
-> “What I cannot create, I do not understand.” — Richard Feynman
 
-A curated, community-friendly collection of tutorials and reference implementations for learning how modern AI systems work by building them.
 
-Explore hands-on resources for language models, tokenizers, inference engines, AI agents, retrieval-augmented generation, image generation, speech, robotics, and more. The goal is to help you move beyond using AI tools and understand the ideas and engineering behind them.
+Welcome, human. 🤖
+
+This is a slightly unhinged collection of AI tools, resources, guides, and shiny robot things.
+
+Some are genius. Some are confusing. Some might eat your homework.
+
+Anyway, grab a snack. Let's teach your brain about AI. 🚀
 
 Inspired by [Build Your Own X](https://github.com/codecrafters-io/build-your-own-x).
 
