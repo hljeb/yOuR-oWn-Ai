@@ -1,5 +1,4 @@
-# Build Your Own AI
-
+# 🤖 yOuR-oWn-Ai — welcome to the robot circus 🎪
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Link Check](https://github.com/hljeb/yOuR-oWn-Ai/actions/workflows/link-check.yml/badge.svg)](https://github.com/hljeb/yOuR-oWn-Ai/actions/workflows/link-check.yml)
